@@ -1,0 +1,1 @@
+[www.QuickLearn.ch](www.QuickLearn.ch)
