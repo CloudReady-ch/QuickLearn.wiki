@@ -21,3 +21,13 @@ Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos in
 * STP ton email dans info + mention Reuse QuickLearn 
 ** Ajoute ton email dans ta copie du support et tu pense à citer la source www.Quicklearn.ch
 * Et ce sera mieux de venir nous rejoindre, tu fais un _request_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
+
+## Participer et collaborer ?
+Facile, il te faut un compte Github et tu fais une demande ou un [http://callme.kotte.net](http://callme.kotte.net)
+* T'es qui ?
+* Tu fais quoi ?
+* Tu roules pour qui ?
+* Quelles expériences as-tu ? (dans la formation)
+* Quels supports de formation as-tu déjà monté ?
+* Blended learning, reverse class ?
+* Profil Github/Linkedin/autres...
