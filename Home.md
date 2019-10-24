@@ -5,6 +5,7 @@ Un collectif de coachs et enseignants en informatique ou en culture numérique, 
 
 ### C'est un projet co-associatif, impliquant multiples personnes et organisations.
 * CloudReady.ch, ICT-a.ch, IDAO.ch, ISEIG.ch... Pour commencer.
+* Mais le seul qui commit sur Github, c'est bibi :(
 
 # Pourquoi ?
 Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos intelligences et de la collaboration, il est possible de faire mieux, plus vite, et plus éthique.
