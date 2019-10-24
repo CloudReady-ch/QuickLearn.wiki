@@ -16,6 +16,8 @@ Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos in
 
 # Droits d'usage ?
 * Nos contenus sont sous licence CC-BY-NC-SA, cela ne veut pas dire que tu n'as pas le droit de les utiliser pour une formation payante, mais que tu es invité à contribuer [en participation libre et consciente](https://medium.com/cloudready-ch/participation-libre-et-consciente-e3a321867c7b)
-* Notre IBAN= GB64 REVO 0099 7087 1642 88 (BIC/SWIFT= REVOGB21 et parfois il faut ajouter des XXX derrière)
-* Tu mets en commentaire ton email à inclure dans ton usage du support et tu pense à citer la source www.Quicklearn.ch
+* Notre IBAN= GB64 REVO 0099 7087 1642 88
+** BIC/SWIFT= REVOGB21 (parfois il faut ajouter XXX derrière)
+* STP ton email dans info + mention Reuse QuickLearn 
+** Ajoute ton email dans ta copie du support et tu pense à citer la source www.Quicklearn.ch
 * Et ce sera mieux de venir nous rejoindre, tu fais un _request_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
