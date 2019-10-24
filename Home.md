@@ -1,0 +1,21 @@
+Welcome to the QuickLearn wiki!
+
+# C'est quoi Quicklearn ?
+Un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (éventuellement) aussi leurs supports de formation.
+
+# C'est un projet co-associatif, impliquant multiples personnes et organisations.
+* CloudReady.ch, ICT-a.ch, IDAO.ch, ISEIG.ch... Pour commencer.
+
+# Pourquoi ?
+Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos intelligences et de la collaboration, il est possible de faire mieux, plus vite, et plus éthique.
+
+# Nos valeurs ?
+* +Intelligences (+lucidités)
+* +bienveillance (+bientraitances)
+* +libertés (+autonomisation)
+
+# Droits d'usage ?
+* Nos contenus sont sous licence CC-BY-NC-SA, cela ne veut pas dire que tu n'as pas le droit de les utiliser pour une formation payante, mais que tu es invité à contribuer [en participation libre et consciente](https://medium.com/cloudready-ch/participation-libre-et-consciente-e3a321867c7b)
+* Notre IBAN= GB64 REVO 0099 7087 1642 88 (BIC/SWIFT= REVOGB21 et parfois il faut ajouter des XXX derrière)
+* Tu mets en commentaire ton email à inclure dans ton usage du support et tu pense à citer la source www.Quicklearn.ch
+* Et ce sera mieux de venir nous rejoindre, tu fais un _request_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
