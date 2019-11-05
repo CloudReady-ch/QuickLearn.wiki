@@ -20,7 +20,7 @@ Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos in
 * Notre IBAN= GB64 REVO 0099 7087 1642 88
   * BIC/SWIFT= REVOGB21 (parfois il faut ajouter XXX derrière)
 * STP ton email dans info + mention Reuse QuickLearn 
-  * Ajoute ton email dans ta copie du support et tu pense à citer la source www.Quicklearn.ch
+  * Ajoute ton email dans ta copie du support et tu penses à citer la source www.Quicklearn.ch STP
 * Et ce sera mieux de venir nous rejoindre, tu fais un _request_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
 
 ## Participer et collaborer ?
