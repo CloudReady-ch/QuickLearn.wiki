@@ -32,3 +32,6 @@ Facile, il te faut un compte Github et tu fais une demande ou un [http://callme.
 * Quels supports de formation as-tu déjà monté ?
 * Blended learning, reverse class ?
 * Profil Github/Linkedin/autres...
+
+# Utiliser ?
+C'est ici https://github.com/CloudReady-ch/QuickLearn
