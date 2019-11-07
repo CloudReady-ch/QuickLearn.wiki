@@ -2,6 +2,8 @@
 
 ### Installeur
 * application: Un _package_ d'installation pour ajouter une application dans un ordinateur, dans son [Operating System].
+### OS
+* [Operating System](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27exploitation): Système d'exploitation, comme Linux ou Windows, ou MacOS, ou Android, ou iOS (iPhone, iPad).
 ### Portable
 * Une application: Apte à être utilisée sans installation. 
   * Il n'y a pas de programme d'installation [installeur]. 
