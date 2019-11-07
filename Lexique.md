@@ -5,7 +5,7 @@
 ### OS
 * [Operating System](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27exploitation): Système d'exploitation, comme Linux ou Windows, ou MacOS, ou Android, ou iOS (iPhone, iPad).
 ### Portable (usage abusif comme nom, mieux en adjectif)
-* Une application: Apte à être utilisée sans installation. 
+* Une **application portable**: Apte à être utilisée sans installation. 
   * Il n'y a pas de programme d'installation [installeur]. 
   * Il suffit de l'utiliser directement. Pratique pour être utilisable depuis un [lecteur] réseau, ou sans les droits 'admin' comme avec Chrome (qui passe tout de même par un installeur, même portable). 
   * Il suffit de copier le programme, ou le dossier du programme.
