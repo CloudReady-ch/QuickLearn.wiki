@@ -11,3 +11,7 @@
   * Il suffit de copier le programme, ou le dossier du programme.
 * Un téléphone mobile.
 * Un ordinateur de type laptop, ou notebook, ou autres transportables.
+### URI
+* Unique Resource Identifier: https://fr.wikipedia.org/wiki/Uniform_Resource_Identifier
+  * www: Hyperliens uniques
+  * REST: Adresses Blob ou S3 dans une architecture de services web distribués.
