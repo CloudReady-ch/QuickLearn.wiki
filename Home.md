@@ -35,3 +35,4 @@ Facile, il te faut un compte Github et tu fais une [demande](https://github.com/
 
 # Utiliser ?
 C'est ici https://github.com/CloudReady-ch/QuickLearn
+* Lexique: https://github.com/CloudReady-ch/QuickLearn/wiki/Lexique
