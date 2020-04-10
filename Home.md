@@ -1,7 +1,7 @@
 Welcome to the QuickLearn wiki!
 
 # C'est quoi Quicklearn ?
-A la base c'était un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (_éventuellement_) aussi leurs supports de formation. On ouvre désormais aussi aux formateur utilisant (ou envisageant) d'utiliser le numérique pour donner ses formations (_non nécessairement dans l'informatique_).
+A la base c'était un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (_éventuellement_) aussi leurs supports de formation. On ouvre désormais aussi aux formateur utilisant (_ou envisageant d'utiliser_) le numérique pour donner ses formations (_non nécessairement dans l'informatique_).
 * Raison sociale ou juridique: Aucune
 * Adresse postale: QuickLearn, CP202, CH-1009 Pully.
 * Email: info@quicklearn.ch
