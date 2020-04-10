@@ -1,7 +1,7 @@
 Welcome to the QuickLearn wiki!
 
 # C'est quoi Quicklearn ?
-A la base c'était un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (éventuellement) aussi leurs supports de formation. On ouvre désormais aussi aux formateur utilisant (ou envisageant) d'utiliser le numérique pour donner ses formations (_non nécessairement dans l'informatique_).
+A la base c'était un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (_éventuellement_) aussi leurs supports de formation. On ouvre désormais aussi aux formateur utilisant (ou envisageant) d'utiliser le numérique pour donner ses formations (_non nécessairement dans l'informatique_).
 
 ### C'est un projet co-associatif, impliquant multiples personnes et organisations.
 * CloudReady.ch, ICT-a.ch, IDAO.ch, ISEIG.ch, CPI.ch... Pour commencer.
