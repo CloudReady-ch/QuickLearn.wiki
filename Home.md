@@ -13,7 +13,7 @@ A la base c'était un collectif de coachs et enseignants en informatique ou en c
 
 # Pourquoi ?
 Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos intelligences et de la collaboration, il est possible de faire mieux, plus vite, et plus éthique.
-* Quand tu montes une formation, tu as besoin de remplaçants de confiance aussi. On te recommande les membres signataires [la charte Kalix](http://kalix.ict-a.ch), comme tous les membres de la coopérative de conseillers numériques d'[ICT-a.ch](www.ICT-a.ch). Nous garantissons 10% à nos apporteurs d'affaires sur la première année et 5% sur la seconde.
+* Quand tu montes une formation, tu as besoin de remplaçants de confiance aussi. On te recommande les membres signataires de [la charte Kalix](http://kalix.ict-a.ch), comme tous les membres de la coopérative de conseillers numériques d'[ICT-a.ch](www.ICT-a.ch). Nous garantissons 10% à nos apporteurs d'affaires sur la première année et 5% sur la seconde.
 
 # Nos valeurs ?
 http://charte.quicklearn.ch
