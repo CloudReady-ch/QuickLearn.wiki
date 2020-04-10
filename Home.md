@@ -27,7 +27,7 @@ http://charte.quicklearn.ch
   * NB. avec des liens "externes" possibles.
 * Notre IBAN= GB64 REVO 0099 7087 1642 88
   * BIC/SWIFT= REVOGB21 (parfois il faut ajouter XXX derrière)
-* STP ton email dans info + mention Reuse QuickLearn 
+* STP ton email vers info@quicklearn.ch avec le lien vers ta formation (si disponible)
   * Ajoute ton email dans ta copie du support et tu penses à citer la source www.Quicklearn.ch STP
 * Et ce sera mieux de venir nous rejoindre, tu fais un _[request](https://github.com/CloudReady-ch/QuickLearn/issues/new)_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
 
