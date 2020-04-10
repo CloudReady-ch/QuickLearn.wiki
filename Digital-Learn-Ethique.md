@@ -1,7 +1,7 @@
 # Des formations numériques éthiques et équitables?
 Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soit durable et responsable, il vous est proposé de rejoindre cet espace francophone:
 * https://framavox.org/join/group/121e10bb05b328b0cf19/
-* Le cercle QuickLearn est basé sur
+* Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte.
 
 ## Charte de la formation éthique
 Une charte doit être simple et lisible: Voici les 3 valeurs fondatrice.
