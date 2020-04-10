@@ -26,6 +26,8 @@ A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLe
 * TK code déontologique de la coopérative des formateurs TIC éthiques de Quicklearn (encore à construire)
 * ...
 
+***
+
 # Sources et inspirations
 * https://www.admin.ch/opc/fr/classified-compilation/19995395/index.html
   * Dans le préambule de la constitution suisse, sous réserve d'occulter les références religieuses, se trouve des perles de déontologies.
