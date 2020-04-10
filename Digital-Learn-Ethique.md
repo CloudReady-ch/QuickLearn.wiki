@@ -5,9 +5,12 @@ Afin de réfléchir et mettre en place une transition numérique des modèles de
 
 ## Charte de la formation éthique
 Une charte doit être simple et lisible: Voici les 3 valeurs fondatrices.
-1. **Lucidité - Servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
-2. **Indépendance - Servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
-3. **Bienveillance - Respecter et bien-traiter** les apprenants, les enseignants et les institutions. 
+1. **Lucidité - Servir la vérité**
+  * Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
+2. **Indépendance - Servir l'intérêt public**
+  * Se défaire des spéculations financières et des guerres d’ego.
+3. **Bienveillance - Respecter et bien-traiter** 
+  * les apprenants, les enseignants et les institutions. 
 
 Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation publique ou privée), vous pouvez signer en votre mom propre, ou pour le collectif sous réserve d'en avoir la prérogative.
 
