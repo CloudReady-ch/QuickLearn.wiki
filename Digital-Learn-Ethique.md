@@ -1,0 +1,26 @@
+# Des formations numériques éthiques et équitables?
+Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soit durable et responsable, il vous est proposé de rejoindre cet espace:
+* https://framavox.org/join/group/121e10bb05b328b0cf19/
+
+## Charte de la formation éthique
+Une charte doit être simple et lisible: Voici les 3 valeurs fondatrice.
+1. Lucidité - Servir la vérité: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
+2. Indépendance - Servir l'intérêt public: Se défaire des spéculations financières et des guerres d’ego.
+3. Bienveillance - Respecter et bien-traiter les apprenants, les enseignants et les institutions. 
+
+Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation
+
+Si vous souhaitez l'utiliser comme base pour construire votre propre code de déontologie, qui expliquera
+
+## Signataires
+Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, puis faire un pull request!](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
+* Pascal.KOTTE@ICT-a.ch (Pour le compte de l'association CloudReady.ch et ICT-a.ch) animateur du cercle QuickLearn
+* [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
+
+## Codes déontologiques
+* TK à compléter avec un lien vers votre code. Mais pour notre cercle QuickLearn, la charte des 3 valeurs nous suffit.
+
+# Sources et inspirations
+* 
+* http://le.resilientologue.ch
+* https://www.hesge.ch/geneve/sites/default/files/Documents/HES_SO_Geneve/Textes_legaux/charteethiquedeontologie_hesge-unige.pdf
