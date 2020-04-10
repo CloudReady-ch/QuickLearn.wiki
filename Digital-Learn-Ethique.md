@@ -37,6 +37,7 @@ A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLe
   * Mais ceci nécessite de deviner les "valeurs" sous-jacentes défendues par ce serment
 
 ## à étudier - discuter
+Un code déontologique est trop souvent le moyen d'imposer des règles et des façons de faire, sans en questionner les raisons. Il est donc fondamental de commencer par établir le "Pourquoi? et le "Quoi?" avant de mettre en place un "comment?". Les valeurs fondamentales sont les briques de bases qui vont supporter tous les principes appliqués par la suite, soutenant ces valeurs. Il est nécessaire de les réduire le plus possible, de les assimiler et les retenir au fond de soi-même, car elles modèles nos comportements. Ensuite, on peut les décliner sous forme de serments. Mais la liste des valeurs fondamentales doit rester critiquable et modifiable, avec un consensus fort. Ainsi, une charte des valeurs éthiques, pourra être "mise à niveau" via une nouvelle version, qui devra être à nouveau signée par tous, pour confirmer et continuer d'adhérer à cette nouvelle, tout en conservant ou pas, l'adhésion à la précédente. Des clivages déontologiques sont nécessaires pour la diversité des pensées et ils sont **vivement encouragés**.
 * https://www.afiro.ch/association/charte-ethique
 * https://www.epfl.ch/about/overview/wp-content/uploads/2019/09/Charte-ethique-de-lEFPL.pdf
   * un peu de mal à y trouver des "valeurs" fondatrices et fondamentales...
