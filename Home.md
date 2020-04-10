@@ -4,7 +4,7 @@ Welcome to the QuickLearn wiki!
 Un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (éventuellement) aussi leurs supports de formation.
 
 ### C'est un projet co-associatif, impliquant multiples personnes et organisations.
-* CloudReady.ch, ICT-a.ch, IDAO.ch, ISEIG.ch... Pour commencer.
+* CloudReady.ch, ICT-a.ch, IDAO.ch, ISEIG.ch, CPI.ch... Pour commencer.
 * Mais le seul qui commit sur Github, c'est bibi :( SOS, vient donc me rejoindre !
 
 # Pourquoi ?
