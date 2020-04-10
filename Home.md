@@ -11,6 +11,7 @@ Un collectif de coachs et enseignants en informatique ou en culture numérique, 
 Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos intelligences et de la collaboration, il est possible de faire mieux, plus vite, et plus éthique.
 
 # Nos valeurs ?
+http://charte.quicklearn.ch
 * +Intelligences (+lucidités)
 * +bienveillance (+bientraitances)
 * +libertés (+autonomisation)
