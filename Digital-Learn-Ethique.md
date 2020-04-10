@@ -3,13 +3,13 @@ Afin de réfléchir et mettre en place une transition numérique des modèles de
 * https://framavox.org/join/group/121e10bb05b328b0cf19/
 * Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte.
 
-## Charte des valeurs de la formation éthique
-Une charte doit être simple et lisible: Voici les 3 valeurs fondatrices.
-1. **Lucidité - Servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
-2. **Indépendance - Servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
-3. **Bienveillance - Respecter et bien-traiter** les apprenants, les enseignants et les institutions. 
+## Charte des valeurs fondamentales de la formation éthique 2020
+Une charte doit être simple et lisible: Voici notre proposition des 3 valeurs fondatrices:
+1. **Lucidité, servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
+2. **Indépendance, servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
+3. **Bienveillance, respecter et bien-traiter** les apprenants, les enseignants, la matière et les connaissances, ainsi que les institutions. 
 
-Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation publique ou privée), vous pouvez signer en votre mom propre, ou pour le collectif sous réserve d'en avoir la prérogative.
+Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation publique ou privée), vous pouvez signer en votre mom propre, ou pour le collectif sous réserve d'en avoir la prérogative. Les signataires sont garants de l'intégrité et la maintenance de ces valeurs fondamentales et de leurs évolutions dans le temps.
 
 Si vous souhaitez l'utiliser comme base pour construire votre propre code déontologique, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
 
@@ -25,6 +25,28 @@ A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLe
 * ...
 
 # Sources et inspirations
+* http://le.resilientologue.ch (3 valeurs fondamentales)
+  * reprises dans les statuts http://statuts.cloudready.ch 
+* https://www.unige.ch/ethique/charte/
+  * Très belle charte, claire, véritables valeurs mises en avant
+  * Par contre, intégrer des images vectorielles de malade, juste pour faire joli, très mauvais plan!
+  * https://www.hesge.ch/geneve/sites/default/files/Documents/HES_SO_Geneve/Textes_legaux/charteethiquedeontologie_hesge-unige.pdf
+* [Le Serment d'Archimède (EPFL)](https://fr.wikipedia.org/wiki/Serment_d%27Archim%C3%A8de)
+  * Mais ceci nécessite de deviner les "valeurs" sous-jacentes défendues par ce serment
+
+## à étudier - discuter
 * https://www.afiro.ch/association/charte-ethique
-* http://le.resilientologue.ch
-* https://www.hesge.ch/geneve/sites/default/files/Documents/HES_SO_Geneve/Textes_legaux/charteethiquedeontologie_hesge-unige.pdf
+* https://www.epfl.ch/about/overview/wp-content/uploads/2019/09/Charte-ethique-de-lEFPL.pdf
+  * un peu de mal à y trouver des "valeurs" fondatrices et fondamentales...
+    * esprit d'excellente (travail haute qualité)
+    * un esprit d’entreprise et d’innovation moteur de l’action
+    * un esprit de corps mariant concertation, collaboration et dialogue avec décision et cohésion
+    * un esprit d’ouverture à la diversité et au monde.
+  * Au moins il y a la charte de Bologne en référence, et le Serment d'Archimède.
+* http://www.magna-charta.org/resources/files/the-magna-charta/french
+  * 
+
+## Des contres exemples à éviter
+* Mixe de valeurs et objectifs, flous et peu clair
+  * https://www.hug-ge.ch/sites/interhug/files/structures/gr-formation-continue/chartepedagogiqueweb.pdf
+  * https://www.institut-huaxia.org/institut-huaxia-geneve/code-de-deontologie-de-letudiant/
