@@ -1,6 +1,7 @@
 # Des formations numériques éthiques et équitables?
-Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soit durable et responsable, il vous est proposé de rejoindre cet espace:
+Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soit durable et responsable, il vous est proposé de rejoindre cet espace francophone:
 * https://framavox.org/join/group/121e10bb05b328b0cf19/
+* Le cercle QuickLearn est basé sur
 
 ## Charte de la formation éthique
 Une charte doit être simple et lisible: Voici les 3 valeurs fondatrice.
@@ -10,7 +11,7 @@ Une charte doit être simple et lisible: Voici les 3 valeurs fondatrice.
 
 Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation
 
-Si vous souhaitez l'utiliser comme base pour construire votre propre code de déontologie, qui expliquera
+Si vous souhaitez l'utiliser comme base pour construire votre propre code de déontologie, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
 
 ## Signataires
 Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, puis faire un pull request!](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
@@ -18,7 +19,9 @@ Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, pu
 * [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
 
 ## Codes déontologiques
-* TK à compléter avec un lien vers votre code. Mais pour notre cercle QuickLearn, la charte des 3 valeurs nous suffit.
+A compléter ici avec un lien vers votre code. Mais pour notre cercle QuickLearn, la charte des 3 valeurs nous suffit pour vous permettre d'y entrer.
+* TK code déontologique de la coopérative des formateurs TIC éthiques de Quicklearn (encore à construire)
+* ...
 
 # Sources et inspirations
 * 
