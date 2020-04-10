@@ -19,6 +19,8 @@ Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, pu
   * Rôle: animateur du cercle QuickLearn
 * [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
 
+***
+
 ## Codes déontologiques
 A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLearn**, la charte des 3 valeurs nous suffit pour vous permettre d'y entrer.
 * TK code déontologique de la coopérative des formateurs TIC éthiques de Quicklearn (encore à construire)
