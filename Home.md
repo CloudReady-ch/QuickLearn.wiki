@@ -22,7 +22,7 @@ http://charte.quicklearn.ch
 * +libertés (+autonomisation)
 
 # Droits d'usage ?
-* Nos contenus sont sous licence [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr), cela ne veut pas dire que tu n'as pas le droit de les utiliser pour une formation payante, mais que tu es invité à contribuer [en participation libre et consciente](https://medium.com/cloudready-ch/participation-libre-et-consciente-e3a321867c7b)
+Nos contenus sont sous licence [CC-BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr). Et cela ne veut pas dire que tu n'as pas le droit de les utiliser pour une formation payante, mais que tu es invité à contribuer [en participation libre et consciente](https://medium.com/cloudready-ch/participation-libre-et-consciente-e3a321867c7b)
   * [Les contenus de QuickLearn](https://github.com/CloudReady-ch/QuickLearn)
   * NB. avec des liens "externes" possibles.
 * Notre IBAN= GB64 REVO 0099 7087 1642 88
