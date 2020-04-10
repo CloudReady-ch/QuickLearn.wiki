@@ -15,7 +15,8 @@ Si vous souhaitez l'utiliser comme base pour construire votre propre code de dé
 
 ## Signataires
 Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, puis faire un pull request!](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
-* Pascal.KOTTE@ICT-a.ch (Pour le compte de l'association CloudReady.ch et ICT-a.ch) animateur du cercle QuickLearn
+* Pascal.KOTTE@ICT-a.ch (Pour le compte de l'association CloudReady.ch et ICT-a.ch) 
+  * Rôle: animateur du cercle QuickLearn
 * [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
 
 ## Codes déontologiques
