@@ -3,7 +3,7 @@ Afin de réfléchir et mettre en place une transition numérique des modèles de
 * https://framavox.org/join/group/121e10bb05b328b0cf19/
 * Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte.
 
-## Charte de la formation éthique
+## Charte des valeurs de la formation éthique
 Une charte doit être simple et lisible: Voici les 3 valeurs fondatrices.
 1. **Lucidité - Servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
 2. **Indépendance - Servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
@@ -20,11 +20,11 @@ Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, pu
 * [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
 
 ## Codes déontologiques
-A compléter ici avec un lien vers votre code. Mais pour notre cercle QuickLearn, la charte des 3 valeurs nous suffit pour vous permettre d'y entrer.
+A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLearn**, la charte des 3 valeurs nous suffit pour vous permettre d'y entrer.
 * TK code déontologique de la coopérative des formateurs TIC éthiques de Quicklearn (encore à construire)
 * ...
 
 # Sources et inspirations
-* 
+* https://www.afiro.ch/association/charte-ethique
 * http://le.resilientologue.ch
 * https://www.hesge.ch/geneve/sites/default/files/Documents/HES_SO_Geneve/Textes_legaux/charteethiquedeontologie_hesge-unige.pdf
