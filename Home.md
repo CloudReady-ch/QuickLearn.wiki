@@ -9,7 +9,7 @@ A la base c'était un collectif de coachs et enseignants en informatique ou en c
 
 ### C'est un projet co-associatif, impliquant multiples personnes et organisations.
 * CloudReady.ch, ICT-a.ch, IDAO.ch, ISEIG.ch, CPI.ch... Pour commencer.
-* Mais le seul qui commit sur Github, c'est bibi :( SOS, vient donc me rejoindre !
+* Mais le seul qui commit sur Github, c'est bibi :( SOS, vient donc me rejoindre!
 
 # Pourquoi ?
 Pour augmenter son intelligence, il faut connecter celle des autres: Avec nos intelligences et de la collaboration, il est possible de faire mieux, plus vite, et plus éthique.
@@ -32,7 +32,7 @@ http://charte.quicklearn.ch
 * Et ce sera mieux de venir nous rejoindre, tu fais un _[request](https://github.com/CloudReady-ch/QuickLearn/issues/new)_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
 
 ## Participer et collaborer ?
-Facile, il te faut un compte Github et tu fais une [demande](https://github.com/CloudReady-ch/QuickLearn/issues/new) ou un [http://callme.kotte.net](http://callme.kotte.net). Tu peux aussi sousscrire simpl
+Facile, il te faut un compte Github et tu fais une [demande](https://github.com/CloudReady-ch/QuickLearn/issues/new) ou un [http://callme.kotte.net](http://callme.kotte.net). Tu peux aussi souscrire sur http://prof.quicklearn.ch 
 * T'es qui ?
 * Tu fais quoi ?
 * Tu roules pour qui ?
