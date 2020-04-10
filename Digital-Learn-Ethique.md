@@ -25,6 +25,8 @@ A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLe
 * ...
 
 # Sources et inspirations
+* https://www.admin.ch/opc/fr/classified-compilation/19995395/index.html
+  * Dans le préambule de la constitution suisse, sous réserve d'occulter les références religieuses, se trouve des perles de déontologies.
 * http://le.resilientologue.ch (3 valeurs fondamentales)
   * reprises dans les statuts http://statuts.cloudready.ch 
 * https://www.unige.ch/ethique/charte/
@@ -43,10 +45,15 @@ A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLe
     * un esprit de corps mariant concertation, collaboration et dialogue avec décision et cohésion
     * un esprit d’ouverture à la diversité et au monde.
   * Au moins il y a la charte de Bologne en référence, et le Serment d'Archimède.
-* http://www.magna-charta.org/resources/files/the-magna-charta/french
-  * 
+* [the-magna-charta, Charte de Bologne](http://www.magna-charta.org/resources/files/the-magna-charta/french)
+  * indépendance, évolutivité, liberté+tolérance, ouverture
+* https://www.unil.ch/researcher/fr/home/menuguid/Ethique.html
+  * https://www.unil.ch/researcher/files/live/sites/researcher/files/fns/Ethique/Charte_doctorat.pdf
+  * 72 pages... https://www.unil.ch/researcher/files/live/sites/researcher/files/fns/Ethique/EU_Research_Charter.pdf
 
 ## Des contres exemples à éviter
 * Mixe de valeurs et objectifs, flous et peu clair
   * https://www.hug-ge.ch/sites/interhug/files/structures/gr-formation-continue/chartepedagogiqueweb.pdf
   * https://www.institut-huaxia.org/institut-huaxia-geneve/code-de-deontologie-de-letudiant/
+  * https://www.reflexesante.ch/charte
+    * https://026c37a6-5c71-4c64-bade-7c96c1ca4806.filesusr.com/ugd/59af2b_819f4c39b2004fea8565c5d4984b6d00.pdf
