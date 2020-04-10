@@ -4,14 +4,14 @@ Afin de réfléchir et mettre en place une transition numérique des modèles de
 * Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte.
 
 ## Charte de la formation éthique
-Une charte doit être simple et lisible: Voici les 3 valeurs fondatrice.
+Une charte doit être simple et lisible: Voici les 3 valeurs fondatrices.
 1. **Lucidité - Servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
 2. **Indépendance - Servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
 3. **Bienveillance - Respecter et bien-traiter** les apprenants, les enseignants et les institutions. 
 
-Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation
+Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation publique ou privée), vous pouvez signer en votre mom propre, ou pour le collectif sous réserve d'en avoir la prérogative.
 
-Si vous souhaitez l'utiliser comme base pour construire votre propre code de déontologie, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
+Si vous souhaitez l'utiliser comme base pour construire votre propre code déontologique, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
 
 ## Signataires
 Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, puis faire un pull request!](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
