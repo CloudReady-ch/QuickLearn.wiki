@@ -32,7 +32,7 @@ http://charte.quicklearn.ch
 * Et ce sera mieux de venir nous rejoindre, tu fais un _[request](https://github.com/CloudReady-ch/QuickLearn/issues/new)_ ici ou [http://callme.kotte.net](http://callme.kotte.net).
 
 ## Participer et collaborer ?
-Facile, il te faut un compte Github et tu fais une [demande](https://github.com/CloudReady-ch/QuickLearn/issues/new) ou un [http://callme.kotte.net](http://callme.kotte.net)
+Facile, il te faut un compte Github et tu fais une [demande](https://github.com/CloudReady-ch/QuickLearn/issues/new) ou un [http://callme.kotte.net](http://callme.kotte.net). Tu peux aussi sousscrire simpl
 * T'es qui ?
 * Tu fais quoi ?
 * Tu roules pour qui ?
