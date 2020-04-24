@@ -41,6 +41,8 @@ Facile, il te faut un compte Github et tu fais une [demande](https://github.com/
 * Quels supports de formation as-tu déjà monté ?
 * Blended learning, reverse class ?
 * Profil Github/Linkedin/autres...
+### Pas encore sûr de rejoindre, mais tu veux suivre nos projets et activités
+* http://prof.quicklearn.ch/ _(Liste de diffusion sous Mailchimp)_
 
 # Utiliser ?
 C'est ici https://github.com/CloudReady-ch/QuickLearn
