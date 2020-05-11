@@ -18,7 +18,7 @@ Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, pu
 * [ICT-a.ch](Pascal.KOTTE@ICT-a.ch) Pour le compte de l'association http://ICT-a.ch
   * Rôle: animateur du cercle QuickLearn (Pascal.KOTTE@QuickLearn.ch)
 * [CloudReady.ch](Pascal.KOTTE@ICT-a.ch) Pour le compte de l'association http://CloudReady.ch
-* [Pascal KOTTÉ, Pully, CH](pascal.kotte@gmail.com)
+* [Pascal KOTTÉ, Pully, CH](mailto:pascal.kotte@gmail.com) en tant qu'individu et citoyen du monde, franco-suisse.
 * [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
 
 ***
