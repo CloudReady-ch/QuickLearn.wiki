@@ -11,7 +11,7 @@
 
 ## Termes complémentaires ou importants
 ### Installeur
-* application: Un _package_ d'installation pour ajouter une application dans un ordinateur, dans son [Operating System].
+* application: Un _package_ d'installation pour ajouter une application dans un ordinateur, dans son [Operating System](https://github.com/CloudReady-ch/QuickLearn/wiki/Lexique#os).
 ### Mailbox
 * Boîte d'email: mais pour être plus précis: Ton ordinateur ne va disposer que d'un client de messagerie, Eudora ou Outlook, qui va se connecter sur ta ou tes _"mailbox"_, et déplacer en "local" (via POP) ou le répliquer en local (via IMAP), et envoyer des emails vers ta mailbox, qui va la relayer sur le net (via SMTP). Si tu utilises un Webmail, ton client n'est même pas sur ton ordinateur, car tu utilises l'interface dans le "Cloud" de ton fournisseur (Bluewin, Gmail, Outlook.com). Il enverra quand même tes emails via SMTP, mais tu peux désactiver POP/IMAP, sauf pour utiliser un client email sur un mobile, autre que Gmail ou Outlook.
 ### OS
