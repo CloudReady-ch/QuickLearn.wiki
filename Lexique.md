@@ -3,6 +3,7 @@
 * https://www.sospc2424.ch/site/fr/lexique/
 * https://www.dataevent.com/lexique/lexique.php
 * https://fr.wikipedia.org/wiki/Jargon_informatique
+* https://www.vulgarisation-informatique.com/lexique.php
 ## en français
 * https://fr.wiktionary.org/wiki/Cat%C3%A9gorie:Lexique_en_fran%C3%A7ais_de_l%E2%80%99informatique
 * https://www.docteurordinateur.com/dictionnaire-de-termes-techniques-informatiques.html
