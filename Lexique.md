@@ -16,7 +16,8 @@
 * Boîte d'email: mais pour être plus précis: Ton ordinateur ne va disposer que d'un client de messagerie, Eudora ou Outlook, qui va se connecter sur ta ou tes _"mailbox"_, et déplacer en "local" (via POP) ou le répliquer en local (via IMAP), et envoyer des emails vers ta mailbox, qui va la relayer sur le net (via SMTP). Si tu utilises un Webmail, ton client n'est même pas sur ton ordinateur, car tu utilises l'interface dans le "Cloud" de ton fournisseur (Bluewin, Gmail, Outlook.com). Il enverra quand même tes emails via SMTP, mais tu peux désactiver POP/IMAP, sauf pour utiliser un client email sur un mobile, autre que Gmail ou Outlook.
 ### OS
 * [Operating System](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27exploitation): Système d'exploitation, comme Linux ou Windows, ou MacOS, ou Android, ou iOS (iPhone, iPad).
-### Portable (usage ambigu comme nom, mieux en adjectif)
+### Portable 
+Usage très ambigu comme nom, mieux en adjectif.
 * Une **application portable**: Apte à être utilisée sans installation. 
   * Il n'y a pas de programme d'installation [installeur]. 
   * Il suffit de l'utiliser directement. Pratique pour être utilisable depuis un [lecteur] réseau, ou sans les droits 'admin' comme avec Chrome (qui passe tout de même par un installeur, même portable). 
