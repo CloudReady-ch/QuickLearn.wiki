@@ -1,5 +1,15 @@
 # Lexique et jargons numériques
+## Autres lexiques
+* https://www.sospc2424.ch/site/fr/lexique/
+* https://www.dataevent.com/lexique/lexique.php
+* https://fr.wikipedia.org/wiki/Jargon_informatique
+## en français
+* https://fr.wiktionary.org/wiki/Cat%C3%A9gorie:Lexique_en_fran%C3%A7ais_de_l%E2%80%99informatique
+* https://www.docteurordinateur.com/dictionnaire-de-termes-techniques-informatiques.html
+## Anglais > français (sans explications)
+* https://www.epsic.ch/phocadownload/BT/Informatique/lexikinfo.pdf
 
+## Termes complémentaires ou importants
 ### Installeur
 * application: Un _package_ d'installation pour ajouter une application dans un ordinateur, dans son [Operating System].
 ### Mailbox
