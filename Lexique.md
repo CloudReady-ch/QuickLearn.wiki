@@ -19,7 +19,7 @@
 ### Portable 
 Usage très ambigu comme nom, mieux en adjectif.
 * Une **application portable**: Apte à être utilisée sans installation. 
-  * Il n'y a pas de programme d'installation [installeur]. 
+  * Il n'y a pas de programme d'installation [installeur](https://fr.wikipedia.org/wiki/Jargon_informatique). 
   * Il suffit de l'utiliser directement. Pratique pour être utilisable depuis un [lecteur] réseau, ou sans les droits 'admin' comme avec Chrome (qui passe tout de même par un installeur, même portable). 
   * Il suffit de copier le programme, ou le dossier du programme.
 * Un téléphone mobile.
