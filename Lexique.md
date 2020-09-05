@@ -13,6 +13,7 @@
 ## en français
 * https://fr.wiktionary.org/wiki/Cat%C3%A9gorie:Lexique_en_fran%C3%A7ais_de_l%E2%80%99informatique
 * https://www.docteurordinateur.com/dictionnaire-de-termes-techniques-informatiques.html
+* https://www.mixconcept.fr/blog/lexique-informatique
 ## Anglais > français (sans explications)
 * https://www.epsic.ch/phocadownload/BT/Informatique/lexikinfo.pdf
 
