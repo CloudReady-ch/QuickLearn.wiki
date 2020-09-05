@@ -1,4 +1,5 @@
 # Lexique et jargons numériques
+![source: https://blog.liberetonordi.com/index.php?pages/lexique](https://blog.liberetonordi.com/public/images/dev_vs_user.jpg)
 ## Autres lexiques
 * https://www.sospc2424.ch/site/fr/lexique/
 * https://www.dataevent.com/lexique/lexique.php
