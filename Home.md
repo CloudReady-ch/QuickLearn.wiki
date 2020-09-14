@@ -1,5 +1,6 @@
 Welcome to the QuickLearn wiki!
 * Pour le Blog, c'est ici: [http://blog.quickLearn.ch](http://blog.quickLearn.ch)
+* La liste des formations disponibles (en partie): https://medium.com/quicklearn/colearning/home
 
 # C'est quoi Quicklearn ?
 A la base c'était un collectif de coachs et enseignants en informatique ou en culture numérique, qui explorent et expérimentent des nouvelles méthodes et voies d'apprentissages, et qui mettent en commun (_éventuellement_) aussi leurs supports de formation. On ouvre désormais aussi aux formateur utilisant (_ou envisageant d'utiliser_) le numérique pour donner ses formations (_non nécessairement dans l'informatique_).
