@@ -61,8 +61,8 @@ Un code déontologique est trop souvent le moyen d'imposer des règles et des fa
   * 72 pages... https://www.unil.ch/researcher/files/live/sites/researcher/files/fns/Ethique/EU_Research_Charter.pdf
 
 ## Des contres exemples à éviter
-* Mixe de valeurs et objectifs, flous et peu clair
-  * https://www.hug-ge.ch/sites/interhug/files/structures/gr-formation-continue/chartepedagogiqueweb.pdf
-  * https://www.institut-huaxia.org/institut-huaxia-geneve/code-de-deontologie-de-letudiant/
-  * https://www.reflexesante.ch/charte
-    * https://026c37a6-5c71-4c64-bade-7c96c1ca4806.filesusr.com/ugd/59af2b_819f4c39b2004fea8565c5d4984b6d00.pdf
+Mixe de valeurs et objectifs, flous et peu clair
+* https://www.hug-ge.ch/sites/interhug/files/structures/gr-formation-continue/chartepedagogiqueweb.pdf
+* https://www.institut-huaxia.org/institut-huaxia-geneve/code-de-deontologie-de-letudiant/
+* https://www.reflexesante.ch/charte
+  * https://026c37a6-5c71-4c64-bade-7c96c1ca4806.filesusr.com/ugd/59af2b_819f4c39b2004fea8565c5d4984b6d00.pdf
