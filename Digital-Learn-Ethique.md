@@ -16,7 +16,7 @@ Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur
 Si vous souhaitez l'utiliser comme base pour construire votre propre charte détaillée, ou un code déontologique, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
 
 ## Signataires
-Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, puis faire un pull request!](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github). Utilisez une email personnel pour les signatures individuelles, et de l'organisation pour une signature collective. _On peut volontairement éviter l'option mailto pour éviter une capture d'emails par Bot._ **OK**, si tu n'es pas à l'aise avec Github tu peux faire un email à l'animateur du cercle, ci-dessous:
+Pour signer cette charte, se créer un profil Github et demander à rejoindre ici (http://callme.kotte.net). Utilisez une email personnel pour les signatures individuelles, et de l'organisation pour une signature collective. _On peut volontairement éviter l'option mailto pour éviter une capture d'emails par Bot._ **OK**, si tu n'es pas à l'aise avec Github tu peux faire un email à l'animateur du cercle, ci-dessous:
 * [ICT-a.ch](Pascal.KOTTE@ICT-a.ch) Pour le compte de l'association http://ICT-a.ch
   * Rôle: animateur du cercle QuickLearn (Pascal.KOTTE@QuickLearn.ch)
 * [CloudReady.ch](Pascal.KOTTE@ICT-a.ch) Pour le compte de l'association http://CloudReady.ch
