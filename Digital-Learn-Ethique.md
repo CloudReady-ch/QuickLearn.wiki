@@ -1,17 +1,19 @@
 # Des formations numériques éthiques et équitables?
 Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soit durable et responsable, il vous est proposé de rejoindre cet espace francophone:
-* https://framavox.org/join/group/121e10bb05b328b0cf19/
+* https://framavox.org/join/group/121e10bb05b328b0cf19/ (inactif pour le moment, s'y préinscrire pour s'annoncer)
+  * http://join.quicklearn.ch 
+  * Un espace Teams y sera peut-être substitué ou complété.
 * Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte.
 
 ## Charte des valeurs fondamentales de la formation éthique 2020 ([http://charte.quicklearn.ch](http://charte.quicklearn.ch))
-Une charte doit être simple et lisible: Voici notre proposition des 3 valeurs fondatrices:
+Cette charte a été volontairement minimaliée pour rester simple et lisible, à l'énumération des valeurs qu'elle veut défendre. Voici notre proposition des 3 valeurs fondatrices:
 1. **Lucidité, servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
 2. **Indépendance, servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
 3. **Bienveillance, respecter et bien-traiter** les apprenants, les enseignants, la matière et les connaissances, ainsi que les institutions. 
 
 Si vous êtes d'accord avec ces 3 principes fondateurs, que vous soyez formateur, apprenant, individu ou personne morale (institution ou organisation publique ou privée), vous pouvez signer en votre mom propre, ou pour le collectif sous réserve d'en avoir la prérogative. Les signataires sont garants de l'intégrité et la maintenance de ces valeurs fondamentales et de leurs évolutions dans le temps.
 
-Si vous souhaitez l'utiliser comme base pour construire votre propre code déontologique, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
+Si vous souhaitez l'utiliser comme base pour construire votre propre charte détaillée, ou un code déontologique, qui expliquera comment vous allez mettre en oeuvre et appliquer ces 3 principes, merci d'en ajouter un lien ci-après.
 
 ## Signataires
 Pour signer cette charte, [faîtes un profil sur Gihub, et un fork, modifier, puis faire un pull request!](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github). Utilisez une email personnel pour les signatures individuelles, et de l'organisation pour une signature collective. _On peut volontairement éviter l'option mailto pour éviter une capture d'emails par Bot._ **OK**, si tu n'es pas à l'aise avec Github tu peux faire un email à l'animateur du cercle, ci-dessous:
