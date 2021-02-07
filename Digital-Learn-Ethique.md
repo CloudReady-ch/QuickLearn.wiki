@@ -21,6 +21,7 @@ Pour signer cette charte, se créer un profil Github et demander à rejoindre ic
   * Rôle: animateur du cercle QuickLearn (Pascal.KOTTE@QuickLearn.ch)
 * [CloudReady.ch](Pascal.KOTTE@ICT-a.ch) Pour le compte de l'association http://CloudReady.ch
 * [Pascal KOTTÉ, Pully, CH](mailto:pascal.kotte@gmail.com) en tant qu'individu et citoyen du monde, franco-suisse.
+* [Alain EMERY, Suisse romande](http://www.raisingstars.org/nous/)
 * [A toi de venir signer au-dessus, ici](http://computing.travellingfroggy.info/article222/soumettre-un-correctif-sur-github)
 
 ***
