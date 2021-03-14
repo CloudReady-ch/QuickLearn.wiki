@@ -29,6 +29,7 @@ Pour signer cette charte, se créer un profil Github et demander à rejoindre ic
 ## Codes déontologiques
 A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLearn**, la charte des 3 valeurs nous suffit pour vous permettre d'y entrer.
 * TK code déontologique de la coopérative des formateurs TIC éthiques de Quicklearn (encore à construire)
+* [Charte andragogique de l'ISEIG](https://github.com/CloudReady-ch/QuickLearn/blob/master/CharteAndragogique.md)
 * ...
 
 ***
