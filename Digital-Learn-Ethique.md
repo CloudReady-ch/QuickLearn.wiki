@@ -1,5 +1,5 @@
 # Des formations numériques éthiques et équitables?
-Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soit durable et responsable, il vous est proposé de rejoindre cet espace francophone:
+Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soient durables et responsables, il vous est proposé de rejoindre cet espace francophone:
 * https://framavox.org/join/group/121e10bb05b328b0cf19/ (inactif pour le moment, s'y préinscrire pour s'annoncer)
   * http://join.quicklearn.ch 
   * Un espace Teams y sera peut-être substitué ou complété.
