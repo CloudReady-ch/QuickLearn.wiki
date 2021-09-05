@@ -2,7 +2,7 @@
 Afin de réfléchir et mettre en place une transition numérique des modèles de formations qui soient durables et responsables, il vous est proposé de rejoindre cet espace francophone:
 * https://framavox.org/join/group/121e10bb05b328b0cf19/ (inactif pour le moment, s'y préinscrire pour s'annoncer)
   * http://join.quicklearn.ch 
-  * Un espace Teams y sera peut-être substitué ou complété.
+  * Un espace Teams y sera peut-être substitué ou complété, ou une alternative libre en [datacooperative](http://datacooperative.org)...
 * Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte.
 
 ## Charte des valeurs fondamentales de la formation éthique 2020 ([http://charte.quicklearn.ch](http://charte.quicklearn.ch))
