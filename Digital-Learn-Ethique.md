@@ -61,6 +61,8 @@ Un code déontologique est trop souvent le moyen d'imposer des règles et des fa
 * https://www.unil.ch/researcher/fr/home/menuguid/Ethique.html
   * https://www.unil.ch/researcher/files/live/sites/researcher/files/fns/Ethique/Charte_doctorat.pdf
   * 72 pages... https://www.unil.ch/researcher/files/live/sites/researcher/files/fns/Ethique/EU_Research_Charter.pdf
+*  de déontologie RaiseNow : Actions éthiques et durables
+  * 1 page https://www.raisenow.com/fr-ch/ethical-guidelines
 
 ## Des contres exemples à éviter
 Mixe de valeurs et objectifs, flous et peu clair
