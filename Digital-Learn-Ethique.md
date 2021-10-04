@@ -6,7 +6,7 @@ Afin de réfléchir et mettre en place une transition numérique des modèles de
 * Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte. Voire même à toutes autres langues qui veulent la traduire.
 
 ## Charte des valeurs fondamentales de la formation éthique 2020 ([http://charte.quicklearn.ch](http://charte.quicklearn.ch))
-Cette charte a été volontairement minimaliée pour rester simple et lisible, à l'énumération des valeurs qu'elle veut défendre. Voici notre proposition des 3 valeurs fondatrices:
+Cette charte a été volontairement minimalisée pour rester simple et lisible, à l'énumération des valeurs qu'elle veut défendre. Voici notre proposition des 3 valeurs fondatrices:
 1. **Lucidité, servir la vérité**: Nécessite une ouverture d'esprit, de la tolérance et le partage des savoirs.
 2. **Indépendance, servir l'intérêt public**: Se défaire des spéculations financières et des guerres d’ego.
 3. **Bienveillance, respecter et bien-traiter** les apprenants, les enseignants, la matière et les connaissances, ainsi que les institutions. 
