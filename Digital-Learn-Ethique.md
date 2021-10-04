@@ -3,7 +3,7 @@ Afin de réfléchir et mettre en place une transition numérique des modèles de
 * https://framavox.org/join/group/121e10bb05b328b0cf19/ (inactif pour le moment, s'y préinscrire pour s'annoncer)
   * http://join.quicklearn.ch 
   * Un espace Teams y sera peut-être substitué ou complété, ou une alternative libre en [datacooperative](http://datacooperative.org)...
-* Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte. Voir même à toutes autres langues qui veulent la traduire.
+* Le cercle QuickLearn est basé en Suisse romande, mais c'est ouvert à tout francophone, qui adopte notre charte. Voire même à toutes autres langues qui veulent la traduire.
 
 ## Charte des valeurs fondamentales de la formation éthique 2020 ([http://charte.quicklearn.ch](http://charte.quicklearn.ch))
 Cette charte a été volontairement minimaliée pour rester simple et lisible, à l'énumération des valeurs qu'elle veut défendre. Voici notre proposition des 3 valeurs fondatrices:
