@@ -45,6 +45,8 @@ A compléter ici avec un lien vers votre code. Concernant notre cercle **QuickLe
   * https://www.hesge.ch/geneve/sites/default/files/Documents/HES_SO_Geneve/Textes_legaux/charteethiquedeontologie_hesge-unige.pdf
 * [Le Serment d'Archimède (EPFL)](https://fr.wikipedia.org/wiki/Serment_d%27Archim%C3%A8de)
   * Mais ceci nécessite de deviner les "valeurs" sous-jacentes défendues par ce serment
+* La Charte de THECONVERSATION
+  * https://theconversation.com/fr/charter en 10 points
 
 ## à étudier - discuter
 Un code déontologique est trop souvent le moyen d'imposer des règles et des façons de faire, sans en questionner les raisons. Il est donc fondamental de commencer par établir le "Pourquoi? et le "Quoi?" avant de mettre en place un "comment?". Les valeurs fondamentales sont les briques de bases qui vont supporter tous les principes appliqués par la suite, soutenant ces valeurs. Il est nécessaire de les réduire le plus possible, de les assimiler et les retenir au fond de soi-même, car elles modèlent nos comportements. Ensuite, on peut les décliner sous forme de serments. Mais la liste des valeurs fondamentales doit rester critiquable et modifiable, avec un consensus fort. Ainsi, une charte des valeurs éthiques, pourra être "mise à niveau" via une nouvelle version, qui devra être à nouveau signée par tous, pour confirmer et continuer d'adhérer à cette nouvelle, tout en conservant ou pas, l'adhésion à la précédente. Des clivages déontologiques sont nécessaires pour la diversité des pensées et ils sont **vivement encouragés**.
